@@ -1,0 +1,20 @@
+{
+  "name": "biscuit_python",
+  "package": "biscuit-python",
+  "version": "1.0.0",
+  "title": "مكتبة biscuit_python للغة APL",
+  "description": "مكتبة biscuit_python للغة APL. كلمات عربية للغة APL تلف حزمة biscuit_auth.",
+  "entry": "biscuit_python_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "biscuit-python"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "biscuit_python"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-biscuit_python"
+}
