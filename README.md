@@ -1,3 +1,5 @@
+Last updated: 2026-12-17
+
 # مكتبة biscuit_auth للغة APL
 
 مكتبة biscuit_auth للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `biscuit_auth`.
